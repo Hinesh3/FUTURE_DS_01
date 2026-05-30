@@ -1,0 +1,201 @@
+Order_ID,Order_Date,Ship_Date,Ship_Mode,Customer_ID,Customer_Name,Segment,City,State,Region,Product_ID,Category,Sub_Category,Product_Name,Sales,Quantity,Discount,Profit
+10001,2024-01-03,2024-01-07,Standard Class,C001,Aarav Shah,Consumer,Mumbai,Maharashtra,West,P001,Technology,Phones,Apple iPhone 14,85000,1,0.05,17000
+10002,2024-01-05,2024-01-08,First Class,C002,Priya Mehta,Corporate,Delhi,Delhi,North,P002,Technology,Laptops,HP Pavilion 15,55000,1,0.10,8250
+10003,2024-01-07,2024-01-10,Second Class,C003,Ravi Kumar,Home Office,Bangalore,Karnataka,South,P003,Furniture,Chairs,Ergonomic Office Chair,12500,2,0.05,1875
+10004,2024-01-09,2024-01-13,Standard Class,C004,Sneha Patel,Consumer,Ahmedabad,Gujarat,West,P004,Office Supplies,Binders,Premium Binder Set,1800,5,0.00,540
+10005,2024-01-11,2024-01-15,First Class,C005,Vikram Singh,Corporate,Chennai,Tamil Nadu,South,P005,Technology,Accessories,Logitech MX Master 3,8500,2,0.10,1360
+10006,2024-01-13,2024-01-16,Standard Class,C006,Anjali Verma,Consumer,Hyderabad,Telangana,South,P006,Furniture,Tables,Glass Conference Table,35000,1,0.15,3500
+10007,2024-01-15,2024-01-19,Second Class,C007,Rohan Gupta,Home Office,Pune,Maharashtra,West,P007,Office Supplies,Paper,A4 Paper Ream 500 Sheets,450,10,0.00,135
+10008,2024-01-17,2024-01-21,Standard Class,C008,Kavya Nair,Consumer,Kolkata,West Bengal,East,P008,Technology,Monitors,Dell 27 inch Monitor,28000,1,0.05,4200
+10009,2024-01-19,2024-01-22,First Class,C009,Arjun Reddy,Corporate,Jaipur,Rajasthan,North,P009,Office Supplies,Storage,Filing Cabinet 4-Drawer,9500,1,0.10,950
+10010,2024-01-21,2024-01-25,Standard Class,C010,Divya Sharma,Consumer,Lucknow,Uttar Pradesh,North,P010,Furniture,Bookcases,5-Shelf Wooden Bookcase,7800,1,0.00,1560
+10011,2024-01-23,2024-01-27,Second Class,C011,Kiran Joshi,Corporate,Surat,Gujarat,West,P002,Technology,Laptops,HP Pavilion 15,55000,2,0.10,16500
+10012,2024-01-25,2024-01-29,Standard Class,C012,Neha Agarwal,Consumer,Nagpur,Maharashtra,West,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,1,0.05,9000
+10013,2024-01-27,2024-01-31,First Class,C013,Suresh Iyer,Home Office,Coimbatore,Tamil Nadu,South,P012,Office Supplies,Pens,Parker Pen Set,2500,3,0.00,750
+10014,2024-01-29,2024-02-02,Standard Class,C014,Meena Das,Consumer,Bhubaneswar,Odisha,East,P013,Furniture,Chairs,Visitor Chair Pack of 2,8500,1,0.10,595
+10015,2024-01-31,2024-02-04,Second Class,C015,Ashok Tiwari,Corporate,Indore,Madhya Pradesh,Central,P001,Technology,Phones,Apple iPhone 14,85000,1,0.00,17000
+10016,2024-02-02,2024-02-06,Standard Class,C016,Pooja Kapoor,Consumer,Chandigarh,Punjab,North,P014,Technology,Printers,HP LaserJet Pro,18500,1,0.10,2775
+10017,2024-02-04,2024-02-08,First Class,C017,Rajesh Mishra,Corporate,Patna,Bihar,East,P015,Office Supplies,Labels,Avery Address Labels,600,8,0.00,180
+10018,2024-02-06,2024-02-09,Standard Class,C018,Sunita Rao,Home Office,Vishakhapatnam,Andhra Pradesh,South,P016,Furniture,Tables,Dining Table 6-Seater,42000,1,0.15,4200
+10019,2024-02-08,2024-02-12,Second Class,C019,Manish Choudhary,Consumer,Ranchi,Jharkhand,East,P017,Office Supplies,Scissors,Fiskars Scissors Pack,1200,4,0.00,360
+10020,2024-02-10,2024-02-14,Standard Class,C020,Deepika Sinha,Corporate,Dehradun,Uttarakhand,North,P018,Technology,Accessories,Sony Headphones WH-1000XM5,32000,1,0.05,6400
+10021,2024-02-12,2024-02-16,First Class,C001,Aarav Shah,Consumer,Mumbai,Maharashtra,West,P019,Furniture,Chairs,Massage Office Chair,22000,1,0.10,2200
+10022,2024-02-14,2024-02-18,Standard Class,C002,Priya Mehta,Corporate,Delhi,Delhi,North,P020,Office Supplies,Envelopes,Self-Seal Envelopes Box,900,6,0.00,270
+10023,2024-02-16,2024-02-20,Second Class,C021,Gaurav Pandey,Consumer,Agra,Uttar Pradesh,North,P001,Technology,Phones,Apple iPhone 14,85000,2,0.05,34000
+10024,2024-02-18,2024-02-22,Standard Class,C022,Rekha Bhatt,Home Office,Vadodara,Gujarat,West,P003,Furniture,Chairs,Ergonomic Office Chair,12500,3,0.10,2812.5
+10025,2024-02-20,2024-02-24,First Class,C023,Narendra Kulkarni,Corporate,Nashik,Maharashtra,West,P002,Technology,Laptops,HP Pavilion 15,55000,1,0.15,6875
+10026,2024-02-22,2024-02-26,Standard Class,C024,Anita Dixit,Consumer,Mysore,Karnataka,South,P021,Technology,Cameras,Canon EOS R50,75000,1,0.05,15000
+10027,2024-02-24,2024-02-28,Second Class,C025,Vijay Sethi,Corporate,Madurai,Tamil Nadu,South,P022,Office Supplies,Staples,Staples Heavy Duty,350,15,0.00,105
+10028,2024-02-26,2024-03-01,Standard Class,C026,Latha Venkat,Consumer,Mangalore,Karnataka,South,P023,Furniture,Bookcases,Corner Bookshelf,14500,1,0.10,1450
+10029,2024-02-28,2024-03-03,First Class,C027,Ravi Pillai,Home Office,Thiruvananthapuram,Kerala,South,P024,Technology,Accessories,iPad Keyboard Cover,9500,2,0.05,1900
+10030,2024-03-01,2024-03-05,Standard Class,C028,Shobha Krishnan,Corporate,Kochi,Kerala,South,P025,Office Supplies,Markers,Expo Whiteboard Markers,800,10,0.00,240
+10031,2024-03-03,2024-03-07,Second Class,C029,Anil Menon,Consumer,Thrissur,Kerala,South,P026,Furniture,Tables,Foldable Work Table,6500,2,0.05,975
+10032,2024-03-05,2024-03-09,Standard Class,C030,Prathiba Raj,Corporate,Guwahati,Assam,East,P001,Technology,Phones,Apple iPhone 14,85000,3,0.10,51000
+10033,2024-03-07,2024-03-11,First Class,C031,Bimal Chandra,Consumer,Shillong,Meghalaya,East,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,1,0.00,9000
+10034,2024-03-09,2024-03-13,Standard Class,C032,Trishna Das,Home Office,Goa,Goa,West,P027,Furniture,Chairs,Recliner Sofa Chair,28000,1,0.15,2800
+10035,2024-03-11,2024-03-15,Second Class,C033,Hemant Waghmare,Corporate,Aurangabad,Maharashtra,West,P014,Technology,Printers,HP LaserJet Pro,18500,2,0.10,5550
+10036,2024-03-13,2024-03-17,Standard Class,C034,Sushma Gaikwad,Consumer,Solapur,Maharashtra,West,P004,Office Supplies,Binders,Premium Binder Set,1800,8,0.00,540
+10037,2024-03-15,2024-03-19,First Class,C035,Prakash Chavan,Home Office,Amravati,Maharashtra,West,P028,Technology,Accessories,JBL Bluetooth Speaker,5500,3,0.10,1320
+10038,2024-03-17,2024-03-21,Standard Class,C036,Sudha Mane,Corporate,Kolhapur,Maharashtra,West,P029,Office Supplies,Pens,Staedtler Pens Set,1500,5,0.00,450
+10039,2024-03-19,2024-03-23,Second Class,C037,Ramesh Patil,Consumer,Nanded,Maharashtra,West,P030,Furniture,Tables,Study Table with Shelf,9500,1,0.05,1425
+10040,2024-03-21,2024-03-25,Standard Class,C038,Asha More,Corporate,Latur,Maharashtra,West,P018,Technology,Accessories,Sony Headphones WH-1000XM5,32000,2,0.10,12800
+10041,2024-03-23,2024-03-27,First Class,C039,Jayant Sawant,Consumer,Alibag,Maharashtra,West,P002,Technology,Laptops,HP Pavilion 15,55000,1,0.05,8250
+10042,2024-03-25,2024-03-29,Standard Class,C040,Madhuri Desai,Home Office,Nashik,Maharashtra,West,P031,Office Supplies,Storage,Desk Organizer Premium,2800,3,0.00,840
+10043,2024-03-27,2024-03-31,Second Class,C041,Aditya Jain,Corporate,Jaipur,Rajasthan,North,P001,Technology,Phones,Apple iPhone 14,85000,1,0.00,17000
+10044,2024-03-29,2024-04-02,Standard Class,C042,Ishaan Malhotra,Consumer,Jodhpur,Rajasthan,North,P032,Furniture,Chairs,Study Chair Cushioned,5500,2,0.05,825
+10045,2024-04-01,2024-04-05,First Class,C043,Tarini Kapila,Corporate,Udaipur,Rajasthan,North,P033,Technology,Cameras,GoPro Hero 12,42000,1,0.10,8400
+10046,2024-04-03,2024-04-07,Standard Class,C044,Bhavesh Kothari,Consumer,Kota,Rajasthan,North,P007,Office Supplies,Paper,A4 Paper Ream 500 Sheets,450,20,0.00,135
+10047,2024-04-05,2024-04-09,Second Class,C045,Smita Pareek,Home Office,Ajmer,Rajasthan,North,P034,Furniture,Bookcases,Magazine Rack Wooden,3500,2,0.00,700
+10048,2024-04-07,2024-04-11,Standard Class,C046,Mahesh Rawat,Corporate,Bikaner,Rajasthan,North,P002,Technology,Laptops,HP Pavilion 15,55000,3,0.10,24750
+10049,2024-04-09,2024-04-13,First Class,C047,Geeta Sharma,Consumer,Alwar,Rajasthan,North,P035,Office Supplies,Tape,Scotch Magic Tape Pack,750,12,0.00,225
+10050,2024-04-11,2024-04-15,Standard Class,C048,Vinod Meena,Corporate,Sikar,Rajasthan,North,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,2,0.10,18000
+10051,2024-04-13,2024-04-17,Second Class,C049,Chanda Joshi,Consumer,Bharatpur,Rajasthan,North,P036,Furniture,Tables,L-Shaped Corner Desk,18000,1,0.05,2700
+10052,2024-04-15,2024-04-19,Standard Class,C050,Sunil Yadav,Home Office,Ganganagar,Rajasthan,North,P001,Technology,Phones,Apple iPhone 14,85000,1,0.05,17000
+10053,2024-04-17,2024-04-21,First Class,C003,Ravi Kumar,Home Office,Bangalore,Karnataka,South,P037,Technology,Accessories,Samsung SmartWatch,15000,2,0.10,6000
+10054,2024-04-19,2024-04-23,Standard Class,C051,Padma Anand,Corporate,Hubli,Karnataka,South,P038,Office Supplies,Binders,Ring Binder A4 Pack,2200,4,0.00,660
+10055,2024-04-21,2024-04-25,Second Class,C052,Girish Hegde,Consumer,Belagavi,Karnataka,South,P039,Furniture,Chairs,High-Back Leather Chair,32000,1,0.10,4800
+10056,2024-04-23,2024-04-27,Standard Class,C053,Sheela Kamble,Corporate,Tumkur,Karnataka,South,P014,Technology,Printers,HP LaserJet Pro,18500,1,0.05,2775
+10057,2024-04-25,2024-04-29,First Class,C054,Rajendra Ghosh,Consumer,Kolkata,West Bengal,East,P002,Technology,Laptops,HP Pavilion 15,55000,2,0.15,17050
+10058,2024-04-27,2024-05-01,Standard Class,C055,Mala Bose,Home Office,Howrah,West Bengal,East,P040,Office Supplies,Stamps,Self-Inking Stamp Set,1800,3,0.00,540
+10059,2024-04-29,2024-05-03,Second Class,C056,Tapas Banerjee,Corporate,Durgapur,West Bengal,East,P041,Furniture,Bookcases,Open Shelf Bookcase,8500,1,0.05,850
+10060,2024-05-01,2024-05-05,Standard Class,C057,Minakshi Mondal,Consumer,Siliguri,West Bengal,East,P001,Technology,Phones,Apple iPhone 14,85000,2,0.10,34000
+10061,2024-05-03,2024-05-07,First Class,C058,Soumya Chatterjee,Corporate,Asansol,West Bengal,East,P042,Technology,Accessories,Corsair Gaming Mouse,4500,3,0.05,1350
+10062,2024-05-05,2024-05-09,Standard Class,C059,Biswajit Roy,Consumer,Malda,West Bengal,East,P043,Office Supplies,Labels,Laser Labels Sheet,450,20,0.00,135
+10063,2024-05-07,2024-05-11,Second Class,C060,Rina Dey,Home Office,Krishnanagar,West Bengal,East,P044,Furniture,Tables,Foldable Dining Table,12000,1,0.10,1800
+10064,2024-05-09,2024-05-13,Standard Class,C061,Pallavi Chakraborty,Corporate,Bardhaman,West Bengal,East,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,1,0.05,9000
+10065,2024-05-11,2024-05-15,First Class,C062,Debarati Sarkar,Consumer,Kharagpur,West Bengal,East,P045,Technology,Cameras,Nikon D3500 DSLR,45000,1,0.10,9000
+10066,2024-05-13,2024-05-17,Standard Class,C063,Tanmoy Mukherjee,Corporate,Midnapore,West Bengal,East,P046,Office Supplies,Pens,Pilot G2 Pens Pack,900,10,0.00,270
+10067,2024-05-15,2024-05-19,Second Class,C064,Sudeshna Sen,Consumer,Jalpaiguri,West Bengal,East,P047,Furniture,Chairs,Dining Chair Set of 4,14500,1,0.05,1450
+10068,2024-05-17,2024-05-21,Standard Class,C065,Arnab Mitra,Home Office,Coochbehar,West Bengal,East,P002,Technology,Laptops,HP Pavilion 15,55000,1,0.10,8250
+10069,2024-05-19,2024-05-23,First Class,C066,Indrani Guha,Corporate,Bankura,West Bengal,East,P048,Office Supplies,Tape,Masking Tape Pack,600,15,0.00,180
+10070,2024-05-21,2024-05-25,Standard Class,C067,Subhasish Pal,Consumer,Purulia,West Bengal,East,P001,Technology,Phones,Apple iPhone 14,85000,1,0.00,17000
+10071,2024-05-23,2024-05-27,Second Class,C068,Mousumi Ghosh,Corporate,North 24 Pgs,West Bengal,East,P049,Furniture,Bookcases,Built-in Bookcase System,22000,1,0.10,3300
+10072,2024-05-25,2024-05-29,Standard Class,C069,Pranab Das,Consumer,South 24 Pgs,West Bengal,East,P050,Technology,Accessories,USB-C Hub 7-Port,3500,5,0.10,1575
+10073,2024-05-27,2024-05-31,First Class,C070,Ananya Bhattacharya,Home Office,Nadia,West Bengal,East,P051,Office Supplies,Storage,Stackable Storage Box,1500,8,0.00,450
+10074,2024-05-29,2024-06-02,Standard Class,C005,Vikram Singh,Corporate,Chennai,Tamil Nadu,South,P001,Technology,Phones,Apple iPhone 14,85000,3,0.05,51000
+10075,2024-05-31,2024-06-04,Second Class,C071,Lalitha Subramanian,Consumer,Madurai,Tamil Nadu,South,P052,Furniture,Tables,Folding Table 4-Feet,4500,3,0.10,1350
+10076,2024-06-02,2024-06-06,Standard Class,C072,Muthu Selvam,Corporate,Trichy,Tamil Nadu,South,P002,Technology,Laptops,HP Pavilion 15,55000,2,0.10,16500
+10077,2024-06-04,2024-06-08,First Class,C073,Kavitha Muthusamy,Consumer,Salem,Tamil Nadu,South,P053,Office Supplies,Binders,Lever Arch File,1200,6,0.00,360
+10078,2024-06-06,2024-06-10,Standard Class,C074,Senthil Ramasamy,Home Office,Erode,Tamil Nadu,South,P054,Technology,Cameras,Sony Alpha ZV-E10,58000,1,0.05,11600
+10079,2024-06-08,2024-06-12,Second Class,C075,Usha Dhandapani,Corporate,Tirunelveli,Tamil Nadu,South,P055,Furniture,Chairs,Kids Study Chair,4500,4,0.00,1800
+10080,2024-06-10,2024-06-14,Standard Class,C076,Balaji Krishnamurthy,Consumer,Vellore,Tamil Nadu,South,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,1,0.10,9000
+10081,2024-06-12,2024-06-16,First Class,C077,Chandrika Raghavan,Corporate,Pondicherry,Pondicherry,South,P056,Office Supplies,Paper,Premium A4 Paper 80gsm,650,15,0.00,195
+10082,2024-06-14,2024-06-18,Standard Class,C078,Karthik Sundaram,Consumer,Dindigul,Tamil Nadu,South,P057,Furniture,Bookcases,Floating Wall Shelf,5500,2,0.05,550
+10083,2024-06-16,2024-06-20,Second Class,C079,Poongothai Selvakumar,Home Office,Nagercoil,Tamil Nadu,South,P001,Technology,Phones,Apple iPhone 14,85000,1,0.10,17000
+10084,2024-06-18,2024-06-22,Standard Class,C080,Thilagam Palanisamy,Corporate,Kumbakonam,Tamil Nadu,South,P058,Technology,Accessories,Mechanical Keyboard,8500,2,0.05,1700
+10085,2024-06-20,2024-06-24,First Class,C081,Arumugam Natarajan,Consumer,Thanjavur,Tamil Nadu,South,P059,Office Supplies,Stamps,Date Stamp Automatic,1400,4,0.00,420
+10086,2024-06-22,2024-06-26,Standard Class,C082,Saroja Annamalai,Corporate,Cuddalore,Tamil Nadu,South,P060,Furniture,Tables,Executive Desk 180cm,32000,1,0.10,4800
+10087,2024-06-24,2024-06-28,Second Class,C083,Vijayalakshmi Ponnusamy,Consumer,Kanchipuram,Tamil Nadu,South,P002,Technology,Laptops,HP Pavilion 15,55000,1,0.15,6875
+10088,2024-06-26,2024-06-30,Standard Class,C084,Muthulakshmi Subramani,Home Office,Chengalpattu,Tamil Nadu,South,P061,Office Supplies,Labels,Folder Tabs Color Pack,380,20,0.00,114
+10089,2024-06-28,2024-07-02,First Class,C085,Rajalakshmi Natarajan,Corporate,Ramanathapuram,Tamil Nadu,South,P001,Technology,Phones,Apple iPhone 14,85000,2,0.05,34000
+10090,2024-06-30,2024-07-04,Standard Class,C086,Saravanan Pillai,Consumer,Thoothukudi,Tamil Nadu,South,P062,Furniture,Chairs,Folding Outdoor Chair,3800,5,0.00,1900
+10091,2024-07-02,2024-07-06,Second Class,C087,Kalaivani Mohan,Corporate,Sivakasi,Tamil Nadu,South,P063,Technology,Accessories,Ring Light 18-inch,7500,3,0.10,2250
+10092,2024-07-04,2024-07-08,Standard Class,C088,Murugesan Rajan,Consumer,Viruthunagar,Tamil Nadu,South,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,2,0.10,18000
+10093,2024-07-06,2024-07-10,First Class,C089,Tamilarasi Velusamy,Home Office,Tenkasi,Tamil Nadu,South,P064,Office Supplies,Binders,Binder Clips Assorted,450,25,0.00,135
+10094,2024-07-08,2024-07-12,Standard Class,C090,Swaminathan Gopal,Corporate,Krishnagiri,Tamil Nadu,South,P065,Furniture,Tables,Round Coffee Table,7500,2,0.05,1125
+10095,2024-07-10,2024-07-14,Second Class,C091,Nirmala Venkataraman,Consumer,Dharmapuri,Tamil Nadu,South,P002,Technology,Laptops,HP Pavilion 15,55000,1,0.10,8250
+10096,2024-07-12,2024-07-16,Standard Class,C092,Thirunavukkarasu Arumugam,Corporate,Namakkal,Tamil Nadu,South,P001,Technology,Phones,Apple iPhone 14,85000,1,0.00,17000
+10097,2024-07-14,2024-07-18,First Class,C093,Vasudevan Krishnamurthy,Consumer,Perambalur,Tamil Nadu,South,P066,Office Supplies,Paper,Recycled Copy Paper,380,12,0.00,114
+10098,2024-07-16,2024-07-20,Standard Class,C094,Kamakshi Duraisamy,Home Office,Ariyalur,Tamil Nadu,South,P067,Furniture,Bookcases,Rustic Bookshelf 5-Tier,11000,1,0.10,1100
+10099,2024-07-18,2024-07-22,Second Class,C095,Muththamizh Sekar,Corporate,Tiruppur,Tamil Nadu,South,P068,Technology,Cameras,Fujifilm Instax Mini 12,7500,2,0.05,750
+10100,2024-07-20,2024-07-24,Standard Class,C096,Ramasamy Palanivel,Consumer,Karur,Tamil Nadu,South,P069,Office Supplies,Pens,Zebra Ballpoint Pens,600,15,0.00,180
+10101,2024-07-22,2024-07-26,First Class,C097,Periyasamy Ravi,Corporate,Sivaganga,Tamil Nadu,South,P070,Furniture,Chairs,Bar Stool Adjustable,6500,4,0.10,2600
+10102,2024-07-24,2024-07-28,Standard Class,C098,Elumalai Subramanian,Consumer,Pudukkottai,Tamil Nadu,South,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,1,0.05,9000
+10103,2024-07-26,2024-07-30,Second Class,C001,Aarav Shah,Consumer,Mumbai,Maharashtra,West,P002,Technology,Laptops,HP Pavilion 15,55000,2,0.10,16500
+10104,2024-07-28,2024-08-01,Standard Class,C006,Anjali Verma,Consumer,Hyderabad,Telangana,South,P001,Technology,Phones,Apple iPhone 14,85000,1,0.05,17000
+10105,2024-07-30,2024-08-03,First Class,C099,Rajini Kumar,Corporate,Secunderabad,Telangana,South,P071,Office Supplies,Storage,Hanging File Organizer,3200,2,0.00,960
+10106,2024-08-01,2024-08-05,Standard Class,C100,Mahender Reddy,Consumer,Warangal,Telangana,South,P072,Furniture,Tables,Nesting Tables Set of 3,9800,1,0.05,1470
+10107,2024-08-03,2024-08-07,Second Class,C101,Sunitha Rao,Home Office,Karimnagar,Telangana,South,P002,Technology,Laptops,HP Pavilion 15,55000,1,0.15,6875
+10108,2024-08-05,2024-08-09,Standard Class,C102,Chandu Goud,Corporate,Nizamabad,Telangana,South,P073,Technology,Accessories,HDMI Cable 4K Pack,1800,8,0.10,1440
+10109,2024-08-07,2024-08-11,First Class,C103,Padmaja Kulkarni,Consumer,Khammam,Telangana,South,P074,Office Supplies,Binders,Spiral Notebook 200pg,900,10,0.00,270
+10110,2024-08-09,2024-08-13,Standard Class,C104,Venkat Reddy Gaddam,Home Office,Nalgonda,Telangana,South,P001,Technology,Phones,Apple iPhone 14,85000,2,0.10,34000
+10111,2024-08-11,2024-08-15,Second Class,C105,Sameer Shaikh,Consumer,Medak,Telangana,South,P075,Furniture,Chairs,Accent Chair Velvet,18000,1,0.10,2700
+10112,2024-08-13,2024-08-17,Standard Class,C106,Farida Begum,Corporate,Adilabad,Telangana,South,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,3,0.10,27000
+10113,2024-08-15,2024-08-19,First Class,C107,Mohammed Iqbal,Consumer,Mahbubnagar,Telangana,South,P076,Office Supplies,Labels,Name Badge Labels,550,18,0.00,165
+10114,2024-08-17,2024-08-21,Standard Class,C108,Zubeda Khatoon,Home Office,Sangareddy,Telangana,South,P077,Furniture,Tables,Extendable Dining Table,28000,1,0.15,2800
+10115,2024-08-19,2024-08-23,Second Class,C109,Siddharth Rao,Corporate,Siddipet,Telangana,South,P002,Technology,Laptops,HP Pavilion 15,55000,1,0.10,8250
+10116,2024-08-21,2024-08-25,Standard Class,C110,Aparna Naidu,Consumer,Suryapet,Telangana,South,P078,Technology,Cameras,DJI Pocket 3 Camera,78000,1,0.05,15600
+10117,2024-08-23,2024-08-27,First Class,C111,Ranga Rao,Corporate,Bhadradri,Telangana,South,P079,Office Supplies,Paper,Inkjet Photo Paper Pack,1200,6,0.00,360
+10118,2024-08-25,2024-08-29,Standard Class,C112,Hymavathi Goud,Consumer,Jayashankar,Telangana,South,P001,Technology,Phones,Apple iPhone 14,85000,1,0.05,17000
+10119,2024-08-27,2024-08-31,Second Class,C113,Omkar Jangam,Home Office,Mancherial,Telangana,South,P080,Furniture,Bookcases,Industrial Metal Bookshelf,15000,1,0.10,2250
+10120,2024-08-29,2024-09-02,Standard Class,C114,Pushpalatha Bandi,Corporate,Peddapalli,Telangana,South,P081,Technology,Accessories,Cable Management Kit,2500,10,0.05,2375
+10121,2024-09-01,2024-09-05,First Class,C001,Aarav Shah,Consumer,Mumbai,Maharashtra,West,P001,Technology,Phones,Apple iPhone 14,85000,2,0.05,34000
+10122,2024-09-03,2024-09-07,Standard Class,C002,Priya Mehta,Corporate,Delhi,Delhi,North,P082,Office Supplies,Pens,Mont Blanc Pen,4500,2,0.00,1350
+10123,2024-09-05,2024-09-09,Second Class,C115,Subbaiah Reddeppa,Consumer,Vizianagaram,Andhra Pradesh,South,P083,Furniture,Tables,Folding Card Table,4200,3,0.05,945
+10124,2024-09-07,2024-09-11,Standard Class,C116,Jayamma Narayana,Home Office,Srikakulam,Andhra Pradesh,South,P002,Technology,Laptops,HP Pavilion 15,55000,2,0.10,16500
+10125,2024-09-09,2024-09-13,First Class,C117,Hanumantha Rao,Corporate,Guntur,Andhra Pradesh,South,P084,Technology,Accessories,Noise Cancelling Earbuds,12000,2,0.10,4800
+10126,2024-09-11,2024-09-15,Standard Class,C118,Durga Prasad,Consumer,Nellore,Andhra Pradesh,South,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,1,0.05,9000
+10127,2024-09-13,2024-09-17,Second Class,C119,Annapurna Devi,Home Office,Ongole,Andhra Pradesh,South,P085,Office Supplies,Storage,Pen Cup Organizer,850,12,0.00,255
+10128,2024-09-15,2024-09-19,Standard Class,C120,Suryanarayana Raju,Corporate,Kurnool,Andhra Pradesh,South,P086,Furniture,Chairs,Stackable Plastic Chairs,2800,6,0.00,1680
+10129,2024-09-17,2024-09-21,First Class,C121,Raghavendra Reddy,Consumer,Kadapa,Andhra Pradesh,South,P001,Technology,Phones,Apple iPhone 14,85000,1,0.00,17000
+10130,2024-09-19,2024-09-23,Standard Class,C122,Kondaiah Chenna,Home Office,Tirupati,Andhra Pradesh,South,P087,Technology,Cameras,Polaroid Now Camera,14000,1,0.05,2800
+10131,2024-09-21,2024-09-25,Second Class,C123,Mallikarjuna Reddy,Corporate,Chittoor,Andhra Pradesh,South,P088,Office Supplies,Binders,Presentation Binders,2800,4,0.00,840
+10132,2024-09-23,2024-09-27,Standard Class,C124,Bhavani Krishnarao,Consumer,Anantapur,Andhra Pradesh,South,P002,Technology,Laptops,HP Pavilion 15,55000,1,0.10,8250
+10133,2024-09-25,2024-09-29,First Class,C125,Sudhakararao Varma,Corporate,Eluru,Andhra Pradesh,South,P089,Furniture,Tables,Computer Desk with Drawers,15000,1,0.05,2250
+10134,2024-09-27,2024-10-01,Standard Class,C126,Padmasri Bandari,Consumer,Vijayawada,Andhra Pradesh,South,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,2,0.10,18000
+10135,2024-09-29,2024-10-03,Second Class,C127,Venu Gopal Rao,Home Office,Rajahmundry,Andhra Pradesh,South,P090,Office Supplies,Tape,Duct Tape Heavy Duty,950,8,0.00,285
+10136,2024-10-01,2024-10-05,Standard Class,C128,Sarada Devi,Corporate,Kakinada,Andhra Pradesh,South,P001,Technology,Phones,Apple iPhone 14,85000,3,0.05,51000
+10137,2024-10-03,2024-10-07,First Class,C129,Srinivasa Rao,Consumer,Amalapuram,Andhra Pradesh,South,P091,Furniture,Chairs,Rocking Chair Wooden,9500,1,0.10,950
+10138,2024-10-05,2024-10-09,Standard Class,C130,Kameshwari Devi,Home Office,Bhimavaram,Andhra Pradesh,South,P002,Technology,Laptops,HP Pavilion 15,55000,1,0.15,6875
+10139,2024-10-07,2024-10-11,Second Class,C131,Narasimha Reddy,Corporate,Ongole,Andhra Pradesh,South,P092,Technology,Accessories,Wireless Charger 15W,3500,4,0.10,1400
+10140,2024-10-09,2024-10-13,Standard Class,C132,Lakshmi Prasad,Consumer,Nandyal,Andhra Pradesh,South,P093,Office Supplies,Pens,Faber-Castell Fineline,1800,6,0.00,540
+10141,2024-10-11,2024-10-15,First Class,C133,Venkateswara Rao,Corporate,Proddatur,Andhra Pradesh,South,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,1,0.05,9000
+10142,2024-10-13,2024-10-17,Standard Class,C134,Anantha Reddy,Consumer,Guntakal,Andhra Pradesh,South,P094,Furniture,Tables,Trestle Work Desk,7500,2,0.00,1500
+10143,2024-10-15,2024-10-19,Second Class,C008,Kavya Nair,Consumer,Kolkata,West Bengal,East,P001,Technology,Phones,Apple iPhone 14,85000,2,0.10,34000
+10144,2024-10-17,2024-10-21,Standard Class,C135,Praful Shah,Corporate,Surat,Gujarat,West,P002,Technology,Laptops,HP Pavilion 15,55000,1,0.10,8250
+10145,2024-10-19,2024-10-23,First Class,C136,Harsha Kotadia,Consumer,Rajkot,Gujarat,West,P095,Furniture,Chairs,Wingback Armchair,24000,1,0.10,3600
+10146,2024-10-21,2024-10-25,Standard Class,C137,Bhumi Patel,Home Office,Junagadh,Gujarat,West,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,2,0.05,18000
+10147,2024-10-23,2024-10-27,Second Class,C138,Maulik Joshi,Corporate,Bhavnagar,Gujarat,West,P096,Office Supplies,Storage,Modular Storage Unit,4500,2,0.00,1350
+10148,2024-10-25,2024-10-29,Standard Class,C139,Vruti Desai,Consumer,Gandhinagar,Gujarat,West,P001,Technology,Phones,Apple iPhone 14,85000,1,0.00,17000
+10149,2024-10-27,2024-10-31,First Class,C140,Chintan Rana,Home Office,Anand,Gujarat,West,P097,Technology,Cameras,Olympus TG-7,32000,1,0.05,6400
+10150,2024-10-29,2024-11-02,Standard Class,C141,Purvi Trivedi,Corporate,Mehsana,Gujarat,West,P098,Office Supplies,Pens,Rotring Isograph Set,3200,3,0.00,960
+10151,2024-11-01,2024-11-05,Second Class,C142,Nirav Banker,Consumer,Bharuch,Gujarat,West,P002,Technology,Laptops,HP Pavilion 15,55000,3,0.10,24750
+10152,2024-11-03,2024-11-07,Standard Class,C143,Jalpa Modi,Home Office,Navsari,Gujarat,West,P099,Furniture,Tables,Sofa Side Table,4800,3,0.10,1440
+10153,2024-11-05,2024-11-09,First Class,C144,Daksh Gandhi,Corporate,Valsad,Gujarat,West,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,1,0.10,9000
+10154,2024-11-07,2024-11-11,Standard Class,C145,Foram Mehta,Consumer,Porbandar,Gujarat,West,P100,Office Supplies,Binders,Soft Cover Notebook,1200,8,0.00,360
+10155,2024-11-09,2024-11-13,Second Class,C146,Keval Rathod,Home Office,Morbi,Gujarat,West,P001,Technology,Phones,Apple iPhone 14,85000,2,0.05,34000
+10156,2024-11-11,2024-11-15,Standard Class,C147,Jinal Jivani,Corporate,Surendranagar,Gujarat,West,P101,Furniture,Chairs,Ottoman Footrest,5500,3,0.10,1650
+10157,2024-11-13,2024-11-17,First Class,C148,Yash Kapadia,Consumer,Patan,Gujarat,West,P002,Technology,Laptops,HP Pavilion 15,55000,2,0.15,17050
+10158,2024-11-15,2024-11-19,Standard Class,C149,Dhruvi Shah,Home Office,Amreli,Gujarat,West,P102,Office Supplies,Paper,Cardstock Paper Pack,1800,5,0.00,540
+10159,2024-11-17,2024-11-21,Second Class,C150,Khushi Parikh,Corporate,Kutch,Gujarat,West,P103,Technology,Accessories,Laptop Stand Adjustable,3500,4,0.05,700
+10160,2024-11-19,2024-11-23,Standard Class,C001,Aarav Shah,Consumer,Mumbai,Maharashtra,West,P104,Furniture,Tables,Height Adjustable Desk,32000,1,0.10,4800
+10161,2024-11-21,2024-11-25,First Class,C002,Priya Mehta,Corporate,Delhi,Delhi,North,P001,Technology,Phones,Apple iPhone 14,85000,1,0.00,17000
+10162,2024-11-23,2024-11-27,Standard Class,C003,Ravi Kumar,Home Office,Bangalore,Karnataka,South,P105,Office Supplies,Storage,Desktop File Holder,1800,6,0.00,540
+10163,2024-11-25,2024-11-29,Second Class,C151,Aryan Acharya,Consumer,Bhopal,Madhya Pradesh,Central,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,2,0.10,18000
+10164,2024-11-27,2024-12-01,Standard Class,C152,Monika Bhatnagar,Corporate,Gwalior,Madhya Pradesh,Central,P002,Technology,Laptops,HP Pavilion 15,55000,1,0.10,8250
+10165,2024-11-29,2024-12-03,First Class,C153,Devendra Singh,Consumer,Jabalpur,Madhya Pradesh,Central,P106,Furniture,Chairs,Executive Wing Chair,28000,1,0.10,4200
+10166,2024-12-01,2024-12-05,Standard Class,C154,Vandana Dubey,Home Office,Ujjain,Madhya Pradesh,Central,P001,Technology,Phones,Apple iPhone 14,85000,3,0.05,51000
+10167,2024-12-03,2024-12-07,Second Class,C155,Hemraj Malviya,Corporate,Rewa,Madhya Pradesh,Central,P107,Office Supplies,Pens,Caran d'Ache Pens Set,5500,2,0.00,1650
+10168,2024-12-05,2024-12-09,Standard Class,C156,Savitri Tripathi,Consumer,Satna,Madhya Pradesh,Central,P108,Technology,Cameras,Canon PowerShot SX70,42000,1,0.05,8400
+10169,2024-12-07,2024-12-11,First Class,C157,Rajkumar Chouhan,Home Office,Ratlam,Madhya Pradesh,Central,P002,Technology,Laptops,HP Pavilion 15,55000,2,0.10,16500
+10170,2024-12-09,2024-12-13,Standard Class,C158,Usha Pande,Corporate,Sagar,Madhya Pradesh,Central,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,1,0.05,9000
+10171,2024-12-11,2024-12-15,Second Class,C159,Govind Raghuvanshi,Consumer,Shahdol,Madhya Pradesh,Central,P109,Furniture,Tables,Drafting Table Adjustable,14000,1,0.10,2100
+10172,2024-12-13,2024-12-17,Standard Class,C160,Nirmala Vishwakarma,Home Office,Chhindwara,Madhya Pradesh,Central,P110,Office Supplies,Binders,Document Holder Clear,1500,10,0.00,450
+10173,2024-12-15,2024-12-19,First Class,C161,Pradeep Soni,Corporate,Betul,Madhya Pradesh,Central,P001,Technology,Phones,Apple iPhone 14,85000,2,0.05,34000
+10174,2024-12-17,2024-12-21,Standard Class,C162,Jyoti Shrivastava,Consumer,Damoh,Madhya Pradesh,Central,P111,Technology,Accessories,Smart Doorbell Camera,8500,2,0.10,3400
+10175,2024-12-19,2024-12-23,Second Class,C163,Mahesh Gupta,Home Office,Vidisha,Madhya Pradesh,Central,P002,Technology,Laptops,HP Pavilion 15,55000,1,0.10,8250
+10176,2024-12-21,2024-12-25,Standard Class,C164,Rekha Yadav,Corporate,Shivpuri,Madhya Pradesh,Central,P112,Office Supplies,Storage,Heavy Duty Shelf,3800,2,0.00,1140
+10177,2024-12-23,2024-12-27,First Class,C165,Santosh Pandey,Consumer,Guna,Madhya Pradesh,Central,P113,Furniture,Chairs,Chaise Lounge Chair,35000,1,0.10,5250
+10178,2024-12-25,2024-12-29,Standard Class,C166,Kamla Devi,Home Office,Tikamgarh,Madhya Pradesh,Central,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,1,0.00,9000
+10179,2024-12-27,2024-12-31,Second Class,C167,Bharat Prasad,Corporate,Chhatarpur,Madhya Pradesh,Central,P001,Technology,Phones,Apple iPhone 14,85000,1,0.05,17000
+10180,2024-12-29,2025-01-02,Standard Class,C168,Phoolmati Rajak,Consumer,Panna,Madhya Pradesh,Central,P114,Office Supplies,Pens,Pigma Micron Set,2800,4,0.00,840
+10181,2025-01-02,2025-01-06,First Class,C001,Aarav Shah,Consumer,Mumbai,Maharashtra,West,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,1,0.05,9000
+10182,2025-01-04,2025-01-08,Standard Class,C169,Sanjay Tripathi,Corporate,Allahabad,Uttar Pradesh,North,P002,Technology,Laptops,HP Pavilion 15,55000,2,0.10,16500
+10183,2025-01-06,2025-01-10,Second Class,C170,Pushpa Shukla,Consumer,Varanasi,Uttar Pradesh,North,P115,Furniture,Tables,Patio Dining Table,18000,1,0.10,2700
+10184,2025-01-08,2025-01-12,Standard Class,C171,Ram Awadh,Home Office,Kanpur,Uttar Pradesh,North,P001,Technology,Phones,Apple iPhone 14,85000,3,0.05,51000
+10185,2025-01-10,2025-01-14,First Class,C172,Savita Gupta,Corporate,Agra,Uttar Pradesh,North,P116,Office Supplies,Binders,Expanding File Folder,2200,5,0.00,660
+10186,2025-01-12,2025-01-16,Standard Class,C173,Suresh Verma,Consumer,Meerut,Uttar Pradesh,North,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,2,0.10,18000
+10187,2025-01-14,2025-01-18,Second Class,C174,Maya Srivastava,Home Office,Noida,Uttar Pradesh,North,P117,Technology,Cameras,Insta360 X4,48000,1,0.05,9600
+10188,2025-01-16,2025-01-20,Standard Class,C175,Ashutosh Mishra,Corporate,Mathura,Uttar Pradesh,North,P002,Technology,Laptops,HP Pavilion 15,55000,1,0.15,6875
+10189,2025-01-18,2025-01-22,First Class,C176,Geeta Chauhan,Consumer,Bareilly,Uttar Pradesh,North,P118,Furniture,Chairs,Papasan Chair Round,8500,2,0.10,1700
+10190,2025-01-20,2025-01-24,Standard Class,C177,Lallan Yadav,Home Office,Aligarh,Uttar Pradesh,North,P001,Technology,Phones,Apple iPhone 14,85000,1,0.00,17000
+10191,2025-01-22,2025-01-26,Second Class,C178,Kamla Gautam,Corporate,Moradabad,Uttar Pradesh,North,P119,Office Supplies,Paper,Glossy Photo Paper A4,1400,8,0.00,420
+10192,2025-01-24,2025-01-28,Standard Class,C179,Hiraman Singh,Consumer,Saharanpur,Uttar Pradesh,North,P120,Furniture,Tables,Bamboo End Table,6500,2,0.05,975
+10193,2025-01-26,2025-01-30,First Class,C180,Phool Kumari,Home Office,Gorakhpur,Uttar Pradesh,North,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,1,0.10,9000
+10194,2025-01-28,2025-02-01,Standard Class,C181,Brijesh Pandey,Corporate,Jhansi,Uttar Pradesh,North,P121,Technology,Accessories,USB Flash Drive 256GB,2800,6,0.10,1680
+10195,2025-01-30,2025-02-03,Second Class,C182,Shanti Prajapati,Consumer,Firozabad,Uttar Pradesh,North,P002,Technology,Laptops,HP Pavilion 15,55000,2,0.10,16500
+10196,2025-02-01,2025-02-05,Standard Class,C183,Tulsiram Kushwaha,Home Office,Etawah,Uttar Pradesh,North,P122,Furniture,Chairs,Bean Bag Large,4500,3,0.05,1350
+10197,2025-02-03,2025-02-07,First Class,C184,Ramkali Devi,Corporate,Mainpuri,Uttar Pradesh,North,P001,Technology,Phones,Apple iPhone 14,85000,2,0.05,34000
+10198,2025-02-05,2025-02-09,Standard Class,C185,Dinesh Chaube,Consumer,Farrukhabad,Uttar Pradesh,North,P123,Office Supplies,Storage,Drawer Cabinet 3-Layer,5200,2,0.00,1560
+10199,2025-02-07,2025-02-11,Second Class,C186,Archana Bajpai,Home Office,Kannauj,Uttar Pradesh,North,P011,Technology,Tablets,Samsung Galaxy Tab S9,45000,1,0.05,9000
+10200,2025-02-09,2025-02-13,Standard Class,C187,Vijay Kumar Tiwari,Corporate,Sitapur,Uttar Pradesh,North,P002,Technology,Laptops,HP Pavilion 15,55000,3,0.10,24750
